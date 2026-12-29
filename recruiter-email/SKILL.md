@@ -19,14 +19,15 @@ Know these, or ask one short question. Never invent them.
 The reader should finish thinking "polite, capable, easy to talk to".
 - **Reader first.** Write from what the reader needs (filling this role well), not what the user wants. Test each sentence: what does it give the reader? Swapping "I" for "you" isn't enough; the benefit has to be real. [LibreTexts, UNC]
 - **Offer before asking.** Say what the user can do for the employer, not what the employer can do for the user. [UNC]
-- **Confident, not boastful:** state facts and results, no self-praise ("I'm a perfect fit").
+- **Confident, not boastful:** state facts and results, no self-praise ("I'm a perfect fit"). Follow "Facts at their true size" in the `natural-phrasing` skill, if installed.
 - **Courteous, not pleading:** no apologizing for writing, no "I know you're busy but", no "just".
+- **Friendly:** sound glad to talk to them. One sincere warm line is enough ("I would be glad to talk"), about something real. People help people they like, but gushing or flattery reads as fake.
 - **Warm, not familiar:** it's a first meeting. No jokes, slang, emoji or gimmicks. [Hofstra]
 - **No pressure:** no deadlines, no "I look forward to your prompt reply", no assuming an interview.
 - **Positive and forward-looking.** Don't volunteer gaps or complaints. If asked about a gap, answer honestly.
 
 ## 3. Keep out of a first message
-- Pay, benefits, time off, remote-work terms or visa questions. They put the user's needs first. Raise pay on the first call or when the recruiter does. If pay decides whether to apply at all, tell the user that; don't put it in the email.
+- Pay, benefits, time off, remote-work terms or visa questions. They put the user's needs first. Raise pay on the first call or when the recruiter does. If pay decides whether to apply at all, tell the user that; don't put it in the email. For the call itself and any offer, use `job-offer-negotiation`, if installed.
 - More than one request.
 - Life story, or the resume retold line by line.
 - Anything untrue, inflated or unconfirmed. Match the resume exactly on titles, numbers and ownership.
@@ -37,7 +38,7 @@ Split the draft into the components below, then into single phrases. For each ph
 | Component | Job | Standard |
 |---|---|---|
 | Subject | Say what this is before it's opened | Specific and brief: role + purpose + name. Nothing clever or vague ("Hello", "Quick question"). |
-| Greeting | Show it's written to this person | "Dear" + name + comma for a first contact. Title only if known: never guess Mr./Ms. from a name. If unsure which name is the surname, use the full name. No name: "Dear Hiring Manager". Never "To Whom It May Concern". |
+| Greeting | Show it's written to this person | "Dear" or "Hello" + the name they go by + comma. Title only if known: never guess Mr./Ms. from a name. A full name reads like a mail merge. If it's unclear which name they use (sources differ, or name order is unfamiliar), write "Hello," and use the name they sign with from then on. No contact at all: "Dear Hiring Manager". Never "To Whom It May Concern". |
 | Introduction | Who is writing, and why | First 1-2 sentences: current role and employer, the exact position, where it was seen, applied or not. Any real connection (referral, past conversation) goes first. No "I hope this email finds you well". No "My name is" when the subject and signature already say it. |
 | Fit | Why the reader should care | Start from a need in *their* posting, then 1-2 true, concrete proofs with scope or result. Adds to the resume, doesn't copy a bullet. |
 | Interest | Why this employer | One specific, true reason that couldn't be sent to another company. UNC calls this the part applicants most often leave out. |
@@ -83,6 +84,6 @@ Read directly: UNC Career Center (Writing Effective Cover Letters); UMN Duluth, 
 Known limits, so don't overstate them:
 - LinkedIn's data is about recruiters writing to candidates. It supports short, personal messages but doesn't prove the same for applicants.
 - Guides disagree on putting the cover letter in the email body (UNC, Rutgers: yes; USC: 2-3 sentences and attach it). Follow the posting. Otherwise send the short email and put the letter on the form.
-- Guides disagree on first names. Default to formal until the reader signs with a first name.
+- Guides disagree on first names. Follow the user's preference, and use whatever name the reader signs with.
 - Holding pay questions until a call is common career advice, not a universal rule.
 - The 75-150 word target, the no-contractions rule and the wording lists in step 2 are house style.
