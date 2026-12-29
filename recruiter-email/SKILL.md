@@ -53,6 +53,7 @@ Then check every phrase for:
 - **Register:** formal and natural. No contractions in a first contact, no exclamation points, no buzzwords, no em dashes.
 - **Variety:** don't start every sentence with "I". [UNC]
 - **Flow:** each sentence follows from the one before it. Read it aloud.
+- **Natural wording:** run the `natural-phrasing` skill on the result, if installed.
 
 ## 5. Length and format
 - First email: about 75-150 words, never over 200. 2-4 short paragraphs with a blank line between them.
