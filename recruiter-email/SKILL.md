@@ -26,6 +26,7 @@ The reader should finish thinking "polite, capable, easy to talk to".
 - **Confident, not boastful:** state facts and results, no self-praise ("I'm a perfect fit"). Follow "Facts at their true size" in the `natural-phrasing` skill, if installed.
 - **Courteous, not pleading:** no apologizing for writing, no "I know you're busy but", no "just".
 - **Friendly:** sound glad to talk to them. One sincere warm line is enough ("I would be glad to talk"), about something real. People help people they like, but gushing or flattery reads as fake.
+- **Finish the offer.** "I would be happy to tell you more about my experience." can feel cut off, because nothing links it to the reader. Add one short condition about their needs: "if it would be helpful". It connects the sentence to them (cohesion) and leaves them free to say no (negative politeness). Keep the "if" about what helps them, not whether the user is good enough: never "if you think I could be a good fit". One "if" per message; more sounds unsure.
 - **Warm, not familiar:** it's a first meeting. No jokes, slang, emoji or gimmicks. [Hofstra]
 - **No pressure:** no deadlines, no "I look forward to your prompt reply", no assuming an interview.
 - **Positive and forward-looking.** Don't volunteer gaps or complaints. If asked about a gap, answer honestly.
@@ -95,7 +96,7 @@ Name spelled right, address checked against the posting, right company and role,
 3. Anything only the user can confirm.
 
 ## Where the standards come from
-Read directly: UNC Career Center (Writing Effective Cover Letters); UMN Duluth, Tufts, Rutgers and USC career centers; Harvard Law sample networking emails; Illinois Writers Workshop; William & Mary and Boise State writing centers; LibreTexts Professional Communications 4.5 (you view); LOUIS Business Communication ch. 6 (direct approach); "What To Do (And Not Do) When Emailing Recruiters" (Hofstra); LinkedIn InMail data (2022). From search summaries only: Dummies, "Improve Your Business Writing by Highlighting Benefits, Not Features".
+Read directly: UNC Career Center (Writing Effective Cover Letters); UMN Duluth, Tufts, Rutgers and USC career centers; Harvard Law sample networking emails; Illinois Writers Workshop; William & Mary and Boise State writing centers; LibreTexts Professional Communications 4.5 (you view); LOUIS Business Communication ch. 6 (direct approach); "What To Do (And Not Do) When Emailing Recruiters" (Hofstra); LinkedIn InMail data (2022). From search summaries only: Dummies, "Improve Your Business Writing by Highlighting Benefits, Not Features"; university course notes and Wikipedia on Brown and Levinson's politeness theory; UNC, Duke and UMass writing centers on cohesion.
 
 Known limits, so don't overstate them:
 - LinkedIn's data is about recruiters writing to candidates. It supports short, personal messages but doesn't prove the same for applicants.
@@ -103,4 +104,5 @@ Known limits, so don't overstate them:
 - Guides disagree on first names. Follow the user's preference, and use whatever name the reader signs with.
 - Holding pay questions until a call is common career advice, not a universal rule.
 - Benefits over features comes from business and sales writing. Applying it to recruiter messages, and the "one step broader" limit, are house style.
+- Politeness theory describes how people soften impositions. Using it to finish an offer with "if it would be helpful" is our application, not a published rule for recruiter messages.
 - The 75-150 word target, the no-contractions rule and the wording lists in step 2 are house style.

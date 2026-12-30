@@ -43,6 +43,7 @@ Split each sentence into its phrases: subject, verb + object, prepositional phra
 
 ## 4. Check the joins
 - Each sentence follows from the last. If the link is missing, add the word a person would use ("so", "because", "also", "for example").
+- No stranded sentences. If a line feels alone, it is usually missing its link to the reader or to the line before. Add the reason, condition or result that connects it ("I can send the file" becomes "I can send the file if it would be helpful"), or cut it.
 - Vary length and openings. Several short, equal sentences in a row sound like a list.
 - Don't squeeze. A phrase packed with abstract nouns usually wants to be a clause with a verb.
 - One idea at a time, in the order you'd tell it.
