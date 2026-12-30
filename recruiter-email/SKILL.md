@@ -21,7 +21,7 @@ The reader should finish thinking "polite, capable, easy to talk to".
 - **Offer before asking.** Say what the user can do for the employer, not what the employer can do for the user. [UNC]
 - **Benefits over features.** A feature is what the user built or used; a benefit is what it does for people. In a short first message, lead with the benefit and leave the build details for the resume. Find it by asking "so what does that do for the people who use it?" until the answer is something any employer would want. Then stop: one step broader ("I make our data more reliable and easier for teams to use") is useful, two steps ("I drive business value") is empty. The resume must be able to prove the broad line. Name one tool only if the posting asks for it. [Dummies]
 - **Say what the user does, not what they are.** "I work in enterprise reporting at..." reads more naturally than "I am an Enterprise Reporting Specialist at...". The exact title is on the resume.
-- **Say you use it, not that you like it.** "I like that your team uses dbt" can read as no experience. If it's true, write "I also use dbt in my current job, and I like that your team does too". If it isn't, name the closest thing the user has really done.
+- **Say you use it, not that you like it.** "I like that your team uses dbt" can read as no experience. If it's true, connect the user's experience to the role: "the role builds on the work I already do in dbt". If it isn't, name the closest thing the user has really done.
 - **Broad line plus one proof.** A benefit on its own could come from any applicant. Pair it with one true, specific detail: a tool from the posting, the employer or a result.
 - **Confident, not boastful:** state facts and results, no self-praise ("I'm a perfect fit"). Follow "Facts at their true size" in the `natural-phrasing` skill, if installed.
 - **Courteous, not pleading:** no apologizing for writing, no "I know you're busy but", no "just".
@@ -61,7 +61,16 @@ Then check every phrase for:
 - **Natural wording:** run the `natural-phrasing` skill on the result, if installed.
 
 ## 4b. Cold read
-After the phrase check, have a separate agent read the message as the recruiter, if the user is happy for you to use one. Give it only the message, the role and a one-line description of the job. Leave out the user's background, your reasoning and earlier drafts, because the real reader won't have them. Ask for: first impression, whether they would open the application, any phrase that sounds unnatural, vague or boastful, and the one change that would help most. Treat the answer as one opinion: keep what fits the rules here, never add a fact it suggests without the user confirming it, and don't loop until every comment is gone.
+After the phrase check, have a separate agent read the message as the recruiter, if the user is happy for you to use one. Give it only the message, the role and a one-line description of the job. Leave out the user's background, your reasoning and earlier drafts, because the real reader won't have them. Ask for: first impression, whether they would open the application, any phrase that sounds unnatural, childish, vague or boastful, and the one change that would help most. Treat the answer as one opinion: keep what fits the rules here, never add a fact it suggests without the user confirming it, run any wording it suggests through the phrase check like your own, and don't loop until every comment is gone.
+
+## 4c. Last gate
+Before showing any version, including a one-line fix, read each sentence alone and answer yes to all four:
+1. Would an experienced professional write this to someone they respect? (not childish, not stiff)
+2. Does it say something the reader can use? Run the three tests in `empty-statements`, if installed. (not filler)
+3. Is it true and provable from the resume or the user's own words?
+4. Does it avoid wording the user has already rejected?
+
+If any answer is no, rewrite it and check again. Don't show it with a note.
 
 ## 5. Length and format
 - First email: about 75-150 words, never over 200. 2-4 short paragraphs with a blank line between them.

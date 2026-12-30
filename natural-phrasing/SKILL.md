@@ -47,6 +47,12 @@ Split each sentence into its phrases: subject, verb + object, prepositional phra
 - Don't squeeze. A phrase packed with abstract nouns usually wants to be a clause with a verb.
 - One idea at a time, in the order you'd tell it.
 
+- **Not too simple either.** Plain words are good; childish sentences aren't. Warning signs: "I do X, and I like Y", "you do it too", bare "I like" or "is good", and facts joined only by "and". Work out how the ideas relate (reason, contrast, result, continuation) and make the sentence say it, by putting the lesser idea in a dependent clause or choosing a verb that carries the link.
+  - Too simple: "I also use dbt at work, and I like that your team does too."
+  - Better: "The role builds on the work I already do in dbt."
+  - Overdone: "My extensive dbt expertise aligns seamlessly with your data stack."
+  - Test: would an experienced professional in this field write it to someone they respect? If it could be from a school essay, combine or rework it.
+
 ## 5. Facts at their true size
 For any text where the writer presents their own work (emails, cover letters, profiles, reviews). Confidence comes from stating true things plainly: nothing made up, nothing inflated, nothing played down.
 
@@ -75,7 +81,7 @@ Reword these unless they're literally the best choice:
 - "leverage", "utilize", "spearhead", "robust", "seamless", "delve", "showcase"
 - "not just X but Y", neat groups of three, a dramatic short sentence to finish
 - a colon or dash setting up a reveal
-- vague praise that would fit any company or person
+- vague praise that would fit any company or person (for platitudes, truisms and other empty lines, run the `empty-statements` skill, if installed)
 - "serves as", "stands as", "boasts" where "is" or "has" would do
 - an "-ing" clause tacked on to sound deep ("..., highlighting the importance of...")
 - swapping synonyms to avoid repeating a word; repeat the right word instead
@@ -90,6 +96,8 @@ Look the word up in a collocation dictionary (Oxford, Longman) or search the exa
 ## 8. Final read
 Read the whole piece from the top, as the reader, at speaking pace. Rework any place you'd stumble, reread or wince. Fixing phrases one at a time can break the flow, so this comes last and always happens. Sounding normal is the deciding test: if a line passes every other check but a person wouldn't say it, rewrite it. The facts stay the same.
 
+**Recheck every late change.** Any line added or reworded after the checks, whoever suggested it (you, the user, a reviewer or another agent), goes back through steps 3 to 6, then the whole piece gets this final read again. If the user wrote the line, point out a problem instead of silently changing it. Most bad lines get in as last-minute fixes.
+
 ## Output
 The finished text first. Then one or two lines on what changed in the whole piece, and a short table of only the phrases that changed: before, after, why. If nothing needed changing, say so instead of inventing edits.
 
@@ -99,6 +107,6 @@ The finished text first. Then one or two lines on what changed in the whole piec
 - Why: a role doesn't have a "place in" an industry, "healthcare fintech" is a label copied from the website, and people simply say why they applied.
 
 ## Basis
-Oxford Learner's Dictionaries on collocation (words that combine to sound natural); the Federal Plain Language Guidelines on hidden verbs, noun strings, everyday words and concise writing; Purdue OWL on using a confident, positive tone in business writing. The say-it test, the confidence steps, the list in step 6 and the final read are editing practice, not published rules.
+Oxford Learner's Dictionaries on collocation (words that combine to sound natural); the Federal Plain Language Guidelines on hidden verbs, noun strings, everyday words and concise writing; Purdue OWL on using a confident, positive tone in business writing. Subordination and sentence combining are standard composition teaching. The say-it test, the "not too simple" test, the confidence steps, the list in step 6 and the final read are editing practice, not published rules.
 
 Ideas on protecting facts, judging patterns in clusters and retelling rather than patching were adapted from two MIT-licensed skills: [humanizer-skill](https://github.com/Aboudjem/humanizer-skill) and [not-just-x](https://github.com/farrashaykar/not-just-x). Both go much further if you need scoring or other languages.
